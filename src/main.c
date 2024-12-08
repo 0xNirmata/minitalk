@@ -1,9 +1,16 @@
 #include "minitalk.h"
 
-int	main(int argc, char **argv)
+int	main(int ac, char **av)
 {
-	(void)argc;
-	(void)argv;
-	minitalk();
+	ft_printf("Test\n");
+	if (ac != 3)
+	{
+		ft_printf("Usage: %s <PID_server> <message>", av[0]);
+		exit(EXIT_FAILURE);
+	}
+	while (1)
+	{
+		minitalk();
+	}
 	return (0);
 }

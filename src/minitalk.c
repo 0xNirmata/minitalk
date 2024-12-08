@@ -2,6 +2,6 @@
 
 int	minitalk(void)
 {
-	printf("This is the main logic of minitalk!\n");
+	ft_printf("PID: %d\n", getpid());
 	return (0);
 }

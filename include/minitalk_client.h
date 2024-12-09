@@ -1,5 +1,5 @@
-#ifndef MINITALK_H
-# define MINITALK_H
+#ifndef MINITALK_CLIENT_H
+# define MINITALK_CLIENT_H
 
 # include <stdlib.h>
 # include <stdio.h>
@@ -8,6 +8,15 @@
 # include "../ft_printf/ft_printf.h"
 /* #include "libft.h" */
 /* #include "mlx.h" */
+
+/* COLORS */
+# define RED			"\033[0;31m"
+# define WHITE			"\x1B[37m"
+# define BLACK          "\033[0;30m"
+# define GREEN          "\033[0;32m"
+# define MAGENTA        "\033[0;35m"
+# define CYAN           "\033[0;36m"
+# define RESET          "\033[0m"
 
 /************** MINITALK **************/
 int	minitalk(char **agrs);

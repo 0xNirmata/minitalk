@@ -5,12 +5,23 @@ void	handle_signal(int sig)
 	ft_printf("\nSignal %d handled.\n", sig);
 }
 
-int	minitalk(char **args)
+int	minitalk(int server_pid)
 {
-	(void)args;
-	ft_printf("PID: %d\n", getpid());
-	signal(SIGINT, handle_signal);
-	pause();
+	struct sigaction	sa;
+
+	sa.sa_handler = handle_signal;
+	sa.sa_flags = 0;
+	sigemptyset(&sa.sa_mask);
+	if (sigaction(SIGUSR1, &sa, NULL) == -1)
+	{
+		perror("Erreur sigaction");
+		exit(EXIT_FAILURE);
+	}
+	if (kill(server_pid, SIGUSR1) == -1)
+	{
+		perror("Erreur kill");
+		exit(EXIT_FAILURE);
+	}
 	return (0);
 }
 
@@ -22,6 +33,6 @@ int	main(int ac, char **av)
 		ft_printf("Usage: %s <PID_server> <message>", av[0]);
 		exit(EXIT_FAILURE);
 	}
-	minitalk(av);
+	minitalk(atoi(av[1]));
 	return (0);
 }

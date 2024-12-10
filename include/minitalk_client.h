@@ -19,6 +19,6 @@
 # define RESET          "\033[0m"
 
 /************** MINITALK **************/
-int	minitalk(char **agrs);
+int	minitalk(int server_pid);
 
 #endif

@@ -53,7 +53,7 @@ int	mod_atoi(char *str)
 
 int	main(int ac, char **av)
 {
-	ft_printf("Test\n");
+	ft_printf("Client PID: %d\n", getpid());
 	if (ac != 3)
 	{
 		ft_printf("Usage: %s <PID_server> <message>", av[0]);

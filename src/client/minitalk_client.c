@@ -16,7 +16,7 @@ void	send_bit(int server_pid, char c)
 			kill(server_pid, SIGUSR1);
 		else
 			kill(server_pid, SIGUSR2);
-		usleep(10);
+		usleep(500);
 	}
 }
 

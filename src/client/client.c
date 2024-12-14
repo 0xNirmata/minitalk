@@ -37,7 +37,7 @@ void	send_char(int pid, char *str)
 			if (c == 0)
 				kill(pid, SIGUSR2);
 			ft_printf("%d", c);
-			sleep(1);
+			sleep(5);
 			while (!g_received_from_server)
 			{
 			}

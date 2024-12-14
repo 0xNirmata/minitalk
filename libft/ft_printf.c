@@ -1,6 +1,4 @@
-#include "ft_printf.h"
-#include <stdio.h>
-#include <limits.h>
+#include "libft.h"
 
 static int	handle_format(const char *str, int *count, va_list args, int i)
 {
@@ -41,8 +39,6 @@ int	ft_printf(const char *format, ...)
 	int		count_char;
 	va_list	args;
 
-	if (!format)
-		return (-1);
 	count_char = 0;
 	va_start(args, format);
 	parse_arguments(format, &count_char, args);

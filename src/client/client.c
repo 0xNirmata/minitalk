@@ -10,7 +10,7 @@ void	signal_handler(int sig_num, siginfo_t *info, void *oldact)
 		g_received_from_server = 1;
 	if (sig_num == SIGINT)
 	{
-		ft_printf("\nClosing client...\n");
+		ft_printf(RED"\nClosing client...\n");
 		exit(EXIT_SUCCESS);
 	}
 	return ;
@@ -37,7 +37,6 @@ void	send_char(int pid, char *str)
 			if (c == 0)
 				kill(pid, SIGUSR2);
 			ft_printf("%d", c);
-			sleep(5);
 			while (!g_received_from_server)
 			{
 			}

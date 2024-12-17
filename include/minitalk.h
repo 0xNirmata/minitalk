@@ -5,7 +5,7 @@
 # include <stdio.h>
 # include <unistd.h>
 # include <signal.h>
-# include "../libft/libft.h"
+# include "../ft_printf/ft_printf.h"
 /* #include "mlx.h" */
 
 /* colors */
@@ -20,7 +20,7 @@
 typedef struct s_pchar
 {
 	int		bits;
-	char	*stored_bits;
+	char	stored_bits[8];
 }	t_pchar;
 
 void	set_sigact(void);

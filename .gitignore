@@ -1,7 +1,7 @@
 # Compiled object files
 *.o
 *.d
-obj/
+/obj/
 *.obj
 
 # Executables
@@ -29,5 +29,5 @@ cmake_install.cmake
 *.log
 
 # Customize Executable Makefile
-minitalk_client
-minitalk_server
+/client
+/server
